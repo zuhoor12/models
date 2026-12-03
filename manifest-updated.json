@@ -49,7 +49,8 @@
       "url": "https://raw.githubusercontent.com/zuhoor12/models/main/macbook-ultra-concept/source/MacBook%20Ultra.glb",
       "size": 26571948,
       "sha256": "89c3c97c830058e5e9e82bc84247cc3ee0019cc4fbc8390ba727bfb890253a4b",
-      "credit": "CC0 1.0"
+      "credit": "CC0 1.0",
+      "device": "macbook-pro-16"
     },
     {
       "id": "vivo-x300-ultra-black",
@@ -59,7 +60,10 @@
       "url": "https://raw.githubusercontent.com/zuhoor12/models/main/vivo-x300-ultra-black/source/vivo_x300_ultra_5g_silver.glb",
       "size": 5112400,
       "sha256": "22543fe76f8133705cee5a80e27bd45faefc5091b2cb8d01ccc31c85db67f200",
-      "credit": "CC0 1.0"
+      "credit": "CC0 1.0",
+      "screen": {
+        "node": "Front_Screen"
+      }
     },
     {
       "id": "computer-monitor",
@@ -69,7 +73,8 @@
       "url": "https://raw.githubusercontent.com/zuhoor12/models/main/computer_monitor.glb",
       "size": 92572,
       "sha256": "33be02b35a36a8cc5a7b4422c19f76982d5349b3c5cd1917bb350e08108c2250",
-      "credit": "Computer monitor by hungryshark25 (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/"
+      "credit": "Computer monitor by hungryshark25 (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/",
+      "device": "full-hd"
     },
     {
       "id": "macbook-pro-16-2021",
@@ -89,7 +94,8 @@
       "url": "https://raw.githubusercontent.com/zuhoor12/models/main/monitor.glb",
       "size": 1469568,
       "sha256": "1e53737220c17d9a75a27598c89a9ab3fa5e5d6636910b0f67eda3434a3d7d0e",
-      "credit": "Monitor by Model Wala (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/"
+      "credit": "Monitor by Model Wala (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/",
+      "device": "full-hd"
     }
   ]
 }
