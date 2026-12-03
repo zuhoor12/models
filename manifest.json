@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "models": [
+    {
+      "id": "apple-iphone-17-pro-max",
+      "name": "iPhone 17 Pro Max",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/apple-iphone-17-pro-max/source/iphone17promax.glb",
+      "size": 5320600,
+      "sha256": "6aba520a8b57f168228f67556b67b47bca37f9853d23d8ae53baebd665a7143a",
+      "credit": "CC0 1.0"
+    },
+    {
+      "id": "apple-iphone-17-white-2025",
+      "name": "iPhone 17 (white, 2025)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/apple-iphone-17-white-2025/source/model.glb",
+      "size": 6522728,
+      "sha256": "242e0824c1104a50cfdb683ff28d0fa744b487ca87529e2886c8cc85f6a56408",
+      "credit": "CC0 1.0"
+    },
+    {
+      "id": "apple-iphone-duo-fold-star-white-2026-animated",
+      "name": "iPhone Duo fold (white, 2026, animated)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/apple-iphone-duo-fold-star-white-2026-animated/source/apple_iphone_duo_fold_star_white.glb",
+      "size": 5997544,
+      "sha256": "18681b84de5896513cbaeaefc08ee8af8ed41856aecd85a4791b6075149f3a6d",
+      "credit": "CC0 1.0"
+    },
+    {
+      "id": "apple-iphone-xr-black-2018",
+      "name": "iPhone XR (black, 2018)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/apple-iphone-xr-black-2018/source/apple_iphone_xr_black.glb",
+      "size": 2156680,
+      "sha256": "d9535cf9671de71b51f8b407b1782425d6f1e9af48ffae3f315bddebb0b72d38",
+      "credit": "CC0 1.0"
+    },
+    {
+      "id": "macbook-ultra-concept",
+      "name": "MacBook Ultra (concept)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/macbook-ultra-concept/source/MacBook%20Ultra.glb",
+      "size": 26571948,
+      "sha256": "89c3c97c830058e5e9e82bc84247cc3ee0019cc4fbc8390ba727bfb890253a4b",
+      "credit": "CC0 1.0"
+    },
+    {
+      "id": "vivo-x300-ultra-black",
+      "name": "vivo X300 Ultra (black)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/vivo-x300-ultra-black/source/vivo_x300_ultra_5g_silver.glb",
+      "size": 5112400,
+      "sha256": "22543fe76f8133705cee5a80e27bd45faefc5091b2cb8d01ccc31c85db67f200",
+      "credit": "CC0 1.0"
+    },
+    {
+      "id": "computer-monitor",
+      "name": "Computer monitor",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/computer_monitor.glb",
+      "size": 92572,
+      "sha256": "33be02b35a36a8cc5a7b4422c19f76982d5349b3c5cd1917bb350e08108c2250",
+      "credit": "Computer monitor by hungryshark25 (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "macbook-pro-16-2021",
+      "name": "MacBook Pro 16 (2021)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/macbook_pro_16_2021.glb",
+      "size": 819672,
+      "sha256": "333f2d8414871245f6318da2917e60198a4e5bf944fded24719fca4f80f6eb2c",
+      "credit": "MacBook Pro 16 (2021) by rtql8d (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "monitor",
+      "name": "Monitor",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/monitor.glb",
+      "size": 1469568,
+      "sha256": "1e53737220c17d9a75a27598c89a9ab3fa5e5d6636910b0f67eda3434a3d7d0e",
+      "credit": "Monitor by Model Wala (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}
