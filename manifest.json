@@ -84,7 +84,8 @@
       "url": "https://raw.githubusercontent.com/zuhoor12/models/main/macbook_pro_16_2021.glb",
       "size": 819672,
       "sha256": "333f2d8414871245f6318da2917e60198a4e5bf944fded24719fca4f80f6eb2c",
-      "credit": "MacBook Pro 16 (2021) by rtql8d (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/"
+      "credit": "MacBook Pro 16 (2021) by rtql8d (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/",
+      "device": "macbook-pro-16"
     },
     {
       "id": "monitor",
