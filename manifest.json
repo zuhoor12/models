@@ -9,7 +9,12 @@
       "url": "https://raw.githubusercontent.com/zuhoor12/models/main/apple-iphone-17-pro-max/source/iphone17promax.glb",
       "size": 5320600,
       "sha256": "6aba520a8b57f168228f67556b67b47bca37f9853d23d8ae53baebd665a7143a",
-      "credit": "CC0 1.0"
+      "credit": "CC0 1.0",
+      "screen": {
+        "node": "HkNSnYzBPABcqwM.001",
+        "flip": true,
+        "turn": 180
+      }
     },
     {
       "id": "apple-iphone-17-white-2025",
@@ -39,7 +44,10 @@
       "url": "https://raw.githubusercontent.com/zuhoor12/models/main/apple-iphone-xr-black-2018/source/apple_iphone_xr_black.glb",
       "size": 2156680,
       "sha256": "d9535cf9671de71b51f8b407b1782425d6f1e9af48ffae3f315bddebb0b72d38",
-      "credit": "CC0 1.0"
+      "credit": "CC0 1.0",
+      "screen": {
+        "material": "COLOR Black screen"
+      }
     },
     {
       "id": "macbook-ultra-concept",
@@ -85,6 +93,10 @@
       "size": 819672,
       "sha256": "333f2d8414871245f6318da2917e60198a4e5bf944fded24719fca4f80f6eb2c",
       "credit": "MacBook Pro 16 (2021) by rtql8d (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/",
+      "screen": {
+        "node": "Object_5",
+        "flip": true
+      },
       "device": "macbook-pro-16"
     },
     {
@@ -96,7 +108,10 @@
       "size": 1469568,
       "sha256": "1e53737220c17d9a75a27598c89a9ab3fa5e5d6636910b0f67eda3434a3d7d0e",
       "credit": "Monitor by Model Wala (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/",
-      "device": "full-hd"
+      "device": "full-hd",
+      "screen": {
+        "node": "Cube.001_Material.004_0"
+      }
     }
   ]
 }
