@@ -34,7 +34,8 @@
       "url": "https://raw.githubusercontent.com/zuhoor12/models/main/apple-iphone-duo-fold-star-white-2026-animated/source/apple_iphone_duo_fold_star_white.glb",
       "size": 5997544,
       "sha256": "18681b84de5896513cbaeaefc08ee8af8ed41856aecd85a4791b6075149f3a6d",
-      "credit": "CC0 1.0"
+      "credit": "CC0 1.0",
+      "device": "iphone-duo"
     },
     {
       "id": "apple-iphone-xr-black-2018",
