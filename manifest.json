@@ -87,7 +87,11 @@
       "size": 92572,
       "sha256": "33be02b35a36a8cc5a7b4422c19f76982d5349b3c5cd1917bb350e08108c2250",
       "credit": "Computer monitor by hungryshark25 (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/",
-      "device": "full-hd"
+      "device": "full-hd",
+      "screen": {
+        "node": "Object_6",
+        "yaw": 180
+      }
     },
     {
       "id": "macbook-pro-16-2021",
