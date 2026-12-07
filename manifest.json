@@ -59,7 +59,11 @@
       "size": 26571948,
       "sha256": "89c3c97c830058e5e9e82bc84247cc3ee0019cc4fbc8390ba727bfb890253a4b",
       "credit": "CC0 1.0",
-      "device": "macbook-pro-16"
+      "device": "macbook-pro-16",
+      "screen": {
+        "material": "Display glass nanotexture",
+        "flip": true
+      }
     },
     {
       "id": "vivo-x300-ultra-black",
