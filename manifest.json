@@ -78,22 +78,7 @@
         "node": "Front_Screen"
       }
     },
-    {
-      "id": "computer-monitor",
-      "name": "Computer monitor",
-      "version": "1.0",
-      "kind": "glb",
-      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/computer_monitor.glb",
-      "size": 92572,
-      "sha256": "33be02b35a36a8cc5a7b4422c19f76982d5349b3c5cd1917bb350e08108c2250",
-      "credit": "Computer monitor by hungryshark25 (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/",
-      "device": "full-hd",
-      "screen": {
-        "node": "Object_6",
-        "yaw": 180,
-        "hide": true
-      }
-    },
+    
     {
       "id": "macbook-pro-16-2021",
       "name": "MacBook Pro 16 (2021)",
@@ -108,20 +93,6 @@
         "flip": true
       },
       "device": "macbook-pro-16"
-    },
-    {
-      "id": "monitor",
-      "name": "Monitor",
-      "version": "1.0",
-      "kind": "glb",
-      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/monitor.glb",
-      "size": 1469568,
-      "sha256": "1e53737220c17d9a75a27598c89a9ab3fa5e5d6636910b0f67eda3434a3d7d0e",
-      "credit": "Monitor by Model Wala (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/",
-      "device": "full-hd",
-      "screen": {
-        "node": "Cube.001_Material.004_0"
-      }
     }
   ]
 }
