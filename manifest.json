@@ -90,7 +90,8 @@
       "device": "full-hd",
       "screen": {
         "node": "Object_6",
-        "yaw": 180
+        "yaw": 180,
+        "hide": true
       }
     },
     {
