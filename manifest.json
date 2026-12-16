@@ -62,7 +62,8 @@
       "device": "macbook-pro-16",
       "screen": {
         "material": "Display glass nanotexture",
-        "flip": true
+        "flip": true,
+        "radius": 0.03
       }
     },
     {
@@ -89,7 +90,8 @@
       "credit": "MacBook Pro 16 (2021) by rtql8d (Sketchfab) · CC BY 4.0 · http://creativecommons.org/licenses/by/4.0/",
       "screen": {
         "node": "Object_5",
-        "flip": true
+        "flip": true,
+        "radius": 0.03
       },
       "device": "macbook-pro-16"
     }
