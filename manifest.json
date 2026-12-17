@@ -94,6 +94,84 @@
         "radius": 0.03
       },
       "device": "macbook-pro-16"
+    },
+    {
+      "id": "apple-iphone-14-plus-yellow-2022",
+      "name": "iPhone 14 Plus (yellow, 2022)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/apple-iphone-14-plus-yellow-2022/source/model.glb",
+      "size": 3617412,
+      "sha256": "337afbf6a4f4ae16a10504e49aecc4093b72424d70357a9c8032c11b1400bd65",
+      "credit": "CC0 1.0",
+      "screen": {
+        "material": "IBL_COLOUR_Yellow_Screen (1)"
+      }
+    },
+    {
+      "id": "apple-iphone-17-air-light-gold-2025",
+      "name": "iPhone 17 Air (light gold, 2025)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/apple-iphone-17-air-light-gold-2025/source/model.glb",
+      "size": 4603756,
+      "sha256": "a20e7a2250e5270cbaa4e99abee1d910f6b26244cf7140ab55ba1a5fd109d5aa",
+      "credit": "CC0 1.0",
+      "screen": {
+        "material": "IBL_COLOUR_Gold_Screen"
+      }
+    },
+    {
+      "id": "apple-iphone-18-pro-max-black-2026",
+      "name": "iPhone 18 Pro Max (black, 2026)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/apple-iphone-18-pro-max-black-2026/source/apple_iphone_18_pro_max_black.glb",
+      "size": 3836608,
+      "sha256": "328f8436e52ce7cd0d804b944c7ed84ed0d114247f7be447e8d753722537113e",
+      "credit": "CC0 1.0",
+      "screen": {
+        "material": "COLOUR_Black_Screen"
+      }
+    },
+    {
+      "id": "apple-iphone-18-pro-max-burgundy-2026",
+      "name": "iPhone 18 Pro Max (burgundy, 2026)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/apple-iphone-18-pro-max-burgundy-2026/source/apple_iphone_18_pro_max_burgundy.glb",
+      "size": 3860024,
+      "sha256": "40085543aeb46bc92a4c4cd3032d86bb4cd17d9b9c6a934515d7dcddd2f37b85",
+      "credit": "CC0 1.0",
+      "screen": {
+        "material": "COLOUR_Cherry_Screen"
+      }
+    },
+    {
+      "id": "vivo-x300-fe-radiant-white",
+      "name": "vivo X300 FE (radiant white)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/vivo-x300-fe-radiant-white/source/vivo_x300_fe_5g_radiant_white.glb",
+      "size": 3934840,
+      "sha256": "ca0a504db78b79d6e0f733f3a3616f3028bb41c731f75bb5bf1a8f1aae063502",
+      "credit": "CC0 1.0",
+      "screen": {
+        "node": "Front_Screen"
+      }
+    },
+    {
+      "id": "vivo-x300-halo-pink",
+      "name": "vivo X300 (halo pink)",
+      "version": "1.0",
+      "kind": "glb",
+      "url": "https://raw.githubusercontent.com/zuhoor12/models/main/vivo-x300-halo-pink/source/vivo_x300_5g_halo_pink.glb",
+      "size": 3065288,
+      "sha256": "90d7c84656528feef01887329de560748c8c0813f36d9f1b80b1bbc2476982e9",
+      "credit": "CC0 1.0",
+      "screen": {
+        "node": "Front_Screen"
+      }
     }
   ]
 }
