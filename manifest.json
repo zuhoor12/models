@@ -63,7 +63,8 @@
       "screen": {
         "material": "Display glass nanotexture",
         "flip": true,
-        "radius": 0.03
+        "radius": 0.03,
+        "fit": "contain"
       }
     },
     {
@@ -91,7 +92,8 @@
       "screen": {
         "node": "Object_5",
         "flip": true,
-        "radius": 0.03
+        "radius": 0.03,
+        "fit": "contain"
       },
       "device": "macbook-pro-16"
     },
